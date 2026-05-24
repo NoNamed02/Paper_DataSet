@@ -1,0 +1,60 @@
+﻿genre,figure_type,relative_path
+ALL,market_overview,figures/market/market_supply_demand.png
+SELECTED_8,ema_cross_grid,figures/ema_cross/selected_8_ema_cross_grid.png
+MODEL,trend_decay_model,figures/model/trend_decay_model.png
+Action,normalized,figures/normalized/action_normalized.png
+Action,ema_cross,figures/ema_cross/action_ema_cross.png
+Adventure,normalized,figures/normalized/adventure_normalized.png
+Adventure,ema_cross,figures/ema_cross/adventure_ema_cross.png
+Auto Battler,normalized,figures/normalized/auto_battler_normalized.png
+Auto Battler,ema_cross,figures/ema_cross/auto_battler_ema_cross.png
+Building,normalized,figures/normalized/building_normalized.png
+Building,ema_cross,figures/ema_cross/building_ema_cross.png
+Casual,normalized,figures/normalized/casual_normalized.png
+Casual,ema_cross,figures/ema_cross/casual_ema_cross.png
+Colony Sim,normalized,figures/normalized/colony_sim_normalized.png
+Colony Sim,ema_cross,figures/ema_cross/colony_sim_ema_cross.png
+Dating Sim,normalized,figures/normalized/dating_sim_normalized.png
+Dating Sim,ema_cross,figures/ema_cross/dating_sim_ema_cross.png
+Deckbuilding,normalized,figures/normalized/deckbuilding_normalized.png
+Deckbuilding,ema_cross,figures/ema_cross/deckbuilding_ema_cross.png
+Fantasy,normalized,figures/normalized/fantasy_normalized.png
+Fantasy,ema_cross,figures/ema_cross/fantasy_ema_cross.png
+Farming Sim,normalized,figures/normalized/farming_sim_normalized.png
+Farming Sim,ema_cross,figures/ema_cross/farming_sim_ema_cross.png
+Fighting,normalized,figures/normalized/fighting_normalized.png
+Fighting,ema_cross,figures/ema_cross/fighting_ema_cross.png
+Hidden Object,normalized,figures/normalized/hidden_object_normalized.png
+Hidden Object,ema_cross,figures/ema_cross/hidden_object_ema_cross.png
+Horror,normalized,figures/normalized/horror_normalized.png
+Horror,ema_cross,figures/ema_cross/horror_ema_cross.png
+Life Sim,normalized,figures/normalized/life_sim_normalized.png
+Life Sim,ema_cross,figures/ema_cross/life_sim_ema_cross.png
+Management,normalized,figures/normalized/management_normalized.png
+Management,ema_cross,figures/ema_cross/management_ema_cross.png
+Open World,normalized,figures/normalized/open_world_normalized.png
+Open World,ema_cross,figures/ema_cross/open_world_ema_cross.png
+Point & Click,normalized,figures/normalized/point_click_normalized.png
+Point & Click,ema_cross,figures/ema_cross/point_click_ema_cross.png
+Psychological Horror,normalized,figures/normalized/psychological_horror_normalized.png
+Psychological Horror,ema_cross,figures/ema_cross/psychological_horror_ema_cross.png
+Puzzle,normalized,figures/normalized/puzzle_normalized.png
+Puzzle,ema_cross,figures/ema_cross/puzzle_ema_cross.png
+RPG,normalized,figures/normalized/rpg_normalized.png
+RPG,ema_cross,figures/ema_cross/rpg_ema_cross.png
+Simulation,normalized,figures/normalized/simulation_normalized.png
+Simulation,ema_cross,figures/ema_cross/simulation_ema_cross.png
+Souls-like,normalized,figures/normalized/souls_like_normalized.png
+Souls-like,ema_cross,figures/ema_cross/souls_like_ema_cross.png
+Stealth,normalized,figures/normalized/stealth_normalized.png
+Stealth,ema_cross,figures/ema_cross/stealth_ema_cross.png
+Strategy,normalized,figures/normalized/strategy_normalized.png
+Strategy,ema_cross,figures/ema_cross/strategy_ema_cross.png
+Survival,normalized,figures/normalized/survival_normalized.png
+Survival,ema_cross,figures/ema_cross/survival_ema_cross.png
+Survival Horror,normalized,figures/normalized/survival_horror_normalized.png
+Survival Horror,ema_cross,figures/ema_cross/survival_horror_ema_cross.png
+Visual Novel,normalized,figures/normalized/visual_novel_normalized.png
+Visual Novel,ema_cross,figures/ema_cross/visual_novel_ema_cross.png
+Walking Simulator,normalized,figures/normalized/walking_simulator_normalized.png
+Walking Simulator,ema_cross,figures/ema_cross/walking_simulator_ema_cross.png
